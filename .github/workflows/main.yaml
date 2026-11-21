@@ -7,7 +7,7 @@ name: Daily_bot
 on:
   # push:
   schedule: 
-        - cron: '44 00 * * *'
+        - cron: '12 22 * * *'
 env:
     TOKEN1: ${{ secrets.TOKEN1 }}
     TOKEN2: ${{ secrets.TOKEN2 }}
